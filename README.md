@@ -46,19 +46,19 @@ python LinkGrabber.py <URL> [OPTIONS]
 **Basic Usage:**
 Scrape all links from a page and save to the default file:
 ```bash
-python LinkGrabber.py "https://www.youtube.com/@mkbhd/videos"
+python LinkGrabber.py "https://www.youtube.com/channel/example"
 ```
 
 **Custom Output and Slower Scroll:**
 Save to `my_links.txt` and wait 3 seconds between scrolls:
 ```bash
-python LinkGrabber.py "https://www.youtube.com/@mkbhd/videos" -o my_links.txt -t 3.0
+python LinkGrabber.py "https://www.youtube.com/channel/example" -o my_links.txt -t 3.0
 ```
 
 **Resume Scraping / Set Boundaries:**
 Start grabbing after a specific video and stop when another is reached:
 ```bash
-python LinkGrabber.py "https://www.youtube.com/@mkbhd/videos" --start-after "/watch?v=12345" --stop-after "/watch?v=67890"
+python LinkGrabber.py "https://www.youtube.com/channel/example" --start-after "/watch?v=12345" --stop-after "/watch?v=67890"
 ```
 
 ## Disclaimer
